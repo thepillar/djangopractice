@@ -1,5 +1,5 @@
 from django import forms
-from .models import Profile, Post
+from .models import Profile, Post, Tag
 class ProfileForm(forms.ModelForm):
     class Meta:
         model =Profile
